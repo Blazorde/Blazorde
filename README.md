@@ -71,11 +71,11 @@ Je suis étudiant en **cybersécurité** à **Ynov**, passionné par l'offensive
 
 <div align="center">
   
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Blazorde&show_icons=true&theme=radical&count_private=true&hide_border=true)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blazorde&theme=github_dark" width="100%" alt="GitHub profile summary" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Blazorde&layout=compact&theme=radical&hide_border=true&langs_count=8)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Blazorde&theme=github-compact&hide_border=true&bg_color=0d1117&color=f0f6fc&line=58a6ff&point=30d158" width="100%" alt="GitHub activity graph" />
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Blazorde&theme=radical&hide_border=true)
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=Blazorde&theme=transparent&hide_border=true" width="49%" alt="GitHub streak stats" />
 
 </div>
 
