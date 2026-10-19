@@ -1,115 +1,88 @@
-<div align="center">
+# Blazorde
 
-# Salut, moi c'est Blazorde
-### Développeur en formation | Bachelor Développement - 2e année chez Ynov
+Student at Ynov Campus | Full-Stack Development
 
-![Profile Views](https://komarev.com/ghpvc/?username=Blazorde&color=0e75b6&style=for-the-badge)
+I'm a second-year student at Ynov Campus. I work on personal projects to practise programming, try new technologies and improve my development skills.
 
-</div>
+I'm interested in backend development, databases, software architecture and data. I'm still exploring these areas and figuring out what I want to focus on.
 
----
+## About me
 
-## À propos
+- Studying computer science at Ynov Campus
+- Building personal projects alongside my studies
+- Interested in backend development and how applications work behind the scenes
+- Learning about databases, caching, APIs and infrastructure
+- Exploring different programming languages and development tools
 
-Je suis étudiant à **Ynov Campus** et je passe en **2e année de Bachelor Développement** à partir de septembre 2026.
+## Technologies
 
-Cette année, j'ai surtout avancé sur le développement logiciel, le web, les bases système, l'infrastructure et les outils modernes de dev. J'aime construire des projets concrets, apprendre des technos en profondeur et garder une approche propre, efficace et utile.
+These are technologies I use, have tried, or want to explore further.
 
-- Développement web moderne avec **React**, **Next.js**, **Node.js** et **Tailwind CSS**
-- Programmation avec **Go**, **C**, **C#**, **Rust**, **JavaScript**, **Swift** et **Bash**
-- Bases de données et backend avec **SQL** et **MariaDB**
-- Environnements système et infra avec **macOS**, **Fedora**, **Kali**, **Cisco**, **VMware** et **Docker**
-- Outils de travail : **Git**, **GitHub**, **JetBrains**, **Notion** et **Tauri**
+### Languages
 
----
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-## Projets en cours
+### Web development
 
-- Terminal app en **Rust**, avec une attention particulière sur la performance, l'ergonomie CLI et la fiabilité
-- **Notch Bar macOS**, une expérience desktop native autour de l'interface macOS
-- **SaaS B2B pour entreprise**, avec une approche produit, auth, dashboard et workflows métier
-- Expérimentations avec **Tauri**, **Swift**, **Keycloak**, **Docker** et des stacks full-stack modernes
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white)
 
----
+### Backend and databases
 
-## Stack technique
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 
-### Langages
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+### Tools and infrastructure
 
-### Frontend & Web
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-### Backend, Apps & Auth
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+## Projects
 
-### Systèmes, Infra & Virtualisation
-![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+### Rust Terminal
+A project related to terminal tools and systems programming with Rust.
 
-### Outils
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![JetBrains](https://img.shields.io/badge/JetBrains-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+### CrownKeeper
+A personal software project.
 
----
+### Skyjo
+A project based on the Skyjo card game.
 
-## GitHub Stats
+### macOS Notch Bar
+A macOS application exploring desktop interfaces and system integration.
 
-<div align="center">
+### B2B SaaS and Management Dashboard
+A dashboard project focused on business management and application features.
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Blazorde&theme=github_dark" width="100%" alt="GitHub profile summary" />
+More projects are available in my repositories.
 
-<img src="https://github-readme-stats.vercel.app/api?username=Blazorde&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" width="49%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Blazorde&layout=compact&theme=github_dark&hide_border=true&langs_count=8" width="49%" alt="Top languages" />
+## What I'm learning
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Blazorde&theme=github-compact&hide_border=true&bg_color=0d1117&color=f0f6fc&line=58a6ff&point=30d158" width="100%" alt="GitHub activity graph" />
+I'm currently exploring backend development, database design, caching with Redis, reverse proxies with Nginx and application deployment with Docker.
 
-<img src="https://github-readme-streak-stats-eight.vercel.app?user=Blazorde&theme=github-dark-blue&hide_border=true" width="49%" alt="GitHub streak stats" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Blazorde&theme=github_dark&utcOffset=2" width="49%" alt="Productive time" />
+I'm also interested in data engineering and software architecture. These are areas I'd like to explore further through coursework and personal projects.
 
-</div>
+## Links
 
----
-
-## Objectifs actuels
-
-- Monter en niveau sur le **développement logiciel** et les architectures propres
-- Construire des projets utiles avec une vraie logique produit
-- Approfondir **Rust**, **Swift**, **Next.js**, **Tauri** et les stacks backend modernes
-- Mieux maîtriser l'authentification, les bases de données, Docker et les workflows de déploiement
-
----
-
-## Me contacter
-
-[![GitHub](https://img.shields.io/badge/GitHub-Blazorde-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Blazorde)
-
----
-
-<div align="center">
-
-**Build, learn, ship, improve.**
-
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Blazorde.Blazorde)
-
-</div>
+- GitHub: [@Blazorde](https://github.com/Blazorde)
+- Ko-fi: [Support my work](https://ko-fi.com/blazorde)
