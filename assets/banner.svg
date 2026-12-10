@@ -44,8 +44,7 @@
   </g>
 
   <text x="72" y="128" class="prompt">&gt;</text>
-  <text x="128" y="128" class="title">Blazorde</text>
-  <rect x="466" y="74" width="28" height="62" class="cursor"/>
+  <text x="128" y="128" class="title">Blazorde<tspan class="cursor">_</tspan></text>
 
   <rect x="74" y="156" width="96" height="4" rx="2" fill="url(#accent)"/>
   <text x="74" y="200" class="sub">Backend developer · Rust · IoT &amp; embedded systems</text>
